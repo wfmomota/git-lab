@@ -1,0 +1,1 @@
+这是 file2.txt，用于练习文件状态流转：Untracked → Staged → Committed → Modified。
