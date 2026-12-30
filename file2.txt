@@ -1,1 +1,2 @@
 这是 file2.txt，用于练习文件状态流转：Untracked → Staged → Committed → Modified。
+第三行：在克隆仓库 git-clone-test 中追加，并推送到远程。
